@@ -1,0 +1,216 @@
+{
+    "checksum": "6d3ff4673971c25efdb6fdb9d5a305ba8c35ba947ee1a856d7a97c47638f7049",
+    "data": {
+    "id": "e7a0e9a3-d902-45c7-b2cd-9bba7c79ed0d",
+    "createdAt": 1770482825157,
+    "updatedAt": 1770482831097,
+    "title": "Charging Session Tracker",
+    "messages": [
+        {
+            "id": "9fa1d923-1989-43c6-adfb-e0cc07b6dccd",
+            "role": "user",
+            "content": [
+                {
+                    "type": "text",
+                    "text": "ChargingSession.kt in data/model:"
+                },
+                {
+                    "type": "text",
+                    "text": "kotlin"
+                },
+                {
+                    "type": "text",
+                    "text": "package com.energywatch.data.model"
+                },
+                {
+                    "type": "text",
+                    "text": "data class ChargingSession("
+                },
+                {
+                    "type": "text",
+                    "text": "    val id: Long = System.currentTimeMillis(),"
+                },
+                {
+                    "type": "text",
+                    "text": "    val deviceName: String,"
+                },
+                {
+                    "type": "text",
+                    "text": "    val startTime: Long,"
+                },
+                {
+                    "type": "text",
+                    "text": "    val endTime: Long? = null,"
+                },
+                {
+                    "type": "text",
+                    "text": "    val initialCharge: Int,"
+                },
+                {
+                    "type": "text",
+                    "text": "    val finalCharge: Int? = null,"
+                },
+                {
+                    "type": "text",
+                    "text": "    val energyTransferred: Float? = null // in mAh"
+                },
+                {
+                    "type": "text",
+                    "text": ")"
+                }
+            ],
+            "context": {},
+            "createdAt": 1770482825171,
+            "isInternal": false,
+            "rawContent": {
+                "type": "doc",
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "ChargingSession.kt in data/model:"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "kotlin"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "package com.energywatch.data.model"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paragraph"
+                    },
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "data class ChargingSession("
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "    val id: Long = System.currentTimeMillis(),"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "    val deviceName: String,"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "    val startTime: Long,"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "    val endTime: Long? = null,"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "    val initialCharge: Int,"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "    val finalCharge: Int? = null,"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "    val energyTransferred: Float? = null // in mAh"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": ")"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "autoAppliedRules": []
+        },
+        {
+            "id": "2a0d9037-3897-4bc6-9cdc-13af5e706b23",
+            "role": "system",
+            "content": [
+                {
+                    "type": "errorText",
+                    "text": "You've reached your usage limit. Please try again in 14h 13min (resets at 12:29pm GMT+5:30) or upgrade your plan for higher limits.",
+                    "title": "Usage limit reached",
+                    "actions": [
+                        {
+                            "type": "externalAction",
+                            "title": "Regenerate",
+                            "action": "regenerateLastAnswer"
+                        }
+                    ],
+                    "category": "limitReached"
+                }
+            ],
+            "createdAt": 1770482831097,
+            "isInternal": false
+        }
+    ],
+    "isAgent": true,
+    "isNameGenerated": true,
+    "isCustomAgent": false,
+    "isUnitTestsAgent": false,
+    "isE2EAgent": false,
+    "isWebDevAgent": false,
+    "isQnaAgent": false,
+    "isRepoInfoAgent": false,
+    "model": "auto",
+    "lastUserMessageAt": 1770482825171
+}
+}

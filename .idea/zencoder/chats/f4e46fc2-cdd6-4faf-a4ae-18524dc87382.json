@@ -1,0 +1,87 @@
+{
+    "checksum": "4dd4cc3c0049b91f8339880a80c54094a0f2f6130f0c58dea12174f4450d5431",
+    "data": {
+    "id": "f4e46fc2-cdd6-4faf-a4ae-18524dc87382",
+    "createdAt": 1770544241776,
+    "updatedAt": 1770544252742,
+    "title": "Error-Free App Runner",
+    "messages": [
+        {
+            "id": "ea3ffcb3-2d96-4a9f-a9c8-a0a19add1851",
+            "role": "user",
+            "content": [
+                {
+                    "type": "text",
+                    "text": "fix all the errors and run the app"
+                }
+            ],
+            "context": {
+                "currentFile": {
+                    "fsPath": "C:/Users/LENOVO/OneDrive/Documents/ElectricEnergyWatch/app/src/main/res/nav_graph.xml"
+                }
+            },
+            "createdAt": 1770544241792,
+            "isInternal": false,
+            "rawContent": {
+                "type": "doc",
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "fix all the errors and run the app"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "autoAppliedRules": []
+        },
+        {
+            "id": "19d54100-cb2b-474a-85a8-9107d84df184",
+            "role": "user",
+            "content": [
+                {
+                    "type": "text",
+                    "text": "The request was interrupted due to an error, continue from where you left off"
+                }
+            ],
+            "createdAt": 1770544249019,
+            "isInternal": true,
+            "isHidden": true
+        },
+        {
+            "id": "c7f8db95-d72c-463d-a606-73256dd07b46",
+            "role": "system",
+            "content": [
+                {
+                    "type": "errorText",
+                    "text": "You've reached your usage limit. Please try again in 21h 10min (resets at 12:29pm GMT+5:30) or upgrade your plan for higher limits.",
+                    "title": "Usage limit reached",
+                    "actions": [
+                        {
+                            "type": "externalAction",
+                            "title": "Regenerate",
+                            "action": "regenerateLastAnswer"
+                        }
+                    ],
+                    "category": "limitReached"
+                }
+            ],
+            "createdAt": 1770544252742,
+            "isInternal": false
+        }
+    ],
+    "isAgent": true,
+    "isNameGenerated": true,
+    "isCustomAgent": false,
+    "isUnitTestsAgent": false,
+    "isE2EAgent": false,
+    "isWebDevAgent": false,
+    "isQnaAgent": false,
+    "isRepoInfoAgent": false,
+    "model": "auto",
+    "lastUserMessageAt": 1770544241792
+}
+}

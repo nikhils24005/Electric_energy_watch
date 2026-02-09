@@ -1,0 +1,74 @@
+{
+    "checksum": "4a7e7cdc1bfcffd5050892546186fdf8062fa6c7ebf3b47e909c98b0d93d142a",
+    "data": {
+    "id": "9139e10c-94a6-4f4b-8710-99ecc81de668",
+    "createdAt": 1770544289748,
+    "updatedAt": 1770544295675,
+    "title": "Error Debugger Toolkit",
+    "messages": [
+        {
+            "id": "d9d87426-ad15-44e4-a9c3-7f1c0410fdd0",
+            "role": "user",
+            "content": [
+                {
+                    "type": "text",
+                    "text": "fix all the errords"
+                }
+            ],
+            "context": {
+                "currentFile": {
+                    "fsPath": "C:/Users/LENOVO/OneDrive/Documents/ElectricEnergyWatch/app/src/main/res/nav_graph.xml"
+                }
+            },
+            "createdAt": 1770544289762,
+            "isInternal": false,
+            "rawContent": {
+                "type": "doc",
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "fix all the errords"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "autoAppliedRules": []
+        },
+        {
+            "id": "c8e61872-e3e7-44ec-94b4-5c102fd95e01",
+            "role": "system",
+            "content": [
+                {
+                    "type": "errorText",
+                    "text": "You've reached your usage limit. Please try again in 21h 9min (resets at 12:29pm GMT+5:30) or upgrade your plan for higher limits.",
+                    "title": "Usage limit reached",
+                    "actions": [
+                        {
+                            "type": "externalAction",
+                            "title": "Regenerate",
+                            "action": "regenerateLastAnswer"
+                        }
+                    ],
+                    "category": "limitReached"
+                }
+            ],
+            "createdAt": 1770544295675,
+            "isInternal": false
+        }
+    ],
+    "isAgent": true,
+    "isNameGenerated": true,
+    "isCustomAgent": false,
+    "isUnitTestsAgent": false,
+    "isE2EAgent": false,
+    "isWebDevAgent": false,
+    "isQnaAgent": false,
+    "isRepoInfoAgent": false,
+    "model": "auto",
+    "lastUserMessageAt": 1770544289762
+}
+}
